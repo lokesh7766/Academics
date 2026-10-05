@@ -31,8 +31,34 @@ for ( i = 0; i < n; i++)
 }
 
 
-void searchbook(){
-    printf("laskdalddj");
+void searchbook( struct book  *books,int n){
+    int book_id;
+    printf("enter the the book id u want to find");
+scanf("%d",&book_id);
+    for(int i = 0 ; i < n ; i++){
+if(books[i].id == book_id){
+    printf("the book is available");
+     printf("book : id  %d \n" , books[i].id);
+
+    printf("book : author  %s \n" , books[i].author);
+    printf("book : price  %.2f \n" , books[i].price);
+
+
+}
+else
+printf("the book is not available ");
+
+
+    }
+    
+
+
+
+
+
+
+
+
 }
 
 void issuebook(){
