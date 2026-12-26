@@ -21,8 +21,33 @@ else{
 }
 
 };
-void pop();
-void display();
+void pop(){
+
+    int ele;
+
+         ele = stack[top];
+    printf("item to be popped %d", ele);
+
+    top = top - 1;
+
+};
+void display(){
+
+    if(top == -1 ){
+        printf("stack underflow ");
+
+    }
+    else{
+
+        printf("displaying all elements");
+        for (int i = top ; i >= 0; i--)
+        {
+            printf("%d", stack[i]);
+            /* code */
+        }
+        
+    }
+};
 int main(){
 
     int ch = 1;
