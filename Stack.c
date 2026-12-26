@@ -1,0 +1,55 @@
+#include <stdio.h>
+#include <stdlib.h>
+#define MAX 20
+
+int top = -1;
+int stack[MAX];
+void push(){
+    int ele;
+if (top == MAX)
+{
+    printf("stack overflow");
+
+}
+else{
+
+    printf("enter element ");
+    scanf("%d" , &ele);
+    top = top + 1 ;
+    stack[top] = ele;
+
+}
+
+};
+void pop();
+void display();
+int main(){
+
+    int ch = 1;
+    while (ch )
+    {
+        printf("enter ur choice ");
+        printf("1.push , 2.pop , 3.display , 4. exit ");
+        switch (ch)
+        {
+        case 1:
+            push();/* code */
+            break;
+        case 2:
+            pop();/* code */
+            break;
+        case 3:
+           pop();/* code */
+            break;
+            case 4: 
+            exit(0);
+            break;
+        
+        default:
+        printf("invalid syntax");
+            break;
+        }
+    }
+    
+return 0;  
+}
