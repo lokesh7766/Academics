@@ -53,8 +53,9 @@ int main(){
     int ch = 1;
     while (ch )
     {
-        printf("enter ur choice ");
+        printf("enter ur choice\n ");
         printf("1.push , 2.pop , 3.display , 4. exit ");
+        scanf("%d",&ch);
         switch (ch)
         {
         case 1:
@@ -64,7 +65,7 @@ int main(){
             pop();/* code */
             break;
         case 3:
-           pop();/* code */
+        display();/* code */
             break;
             case 4: 
             exit(0);
