@@ -15,6 +15,7 @@ class Exp {
         try {
             if(b == 0){
                 throw new  DivisionByZero("denominator cannot be zero ");
+
             }
             int res = a/b;
             System.out.println("res = " + res);
