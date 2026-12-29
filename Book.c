@@ -11,8 +11,12 @@ struct Book
 };
 struct Book *p = NULL ;
 int n = 0;
-void create(void);
-void display(void);
-void search(void);
-void issueBook(void);
-void returnBook(void);
+void create(void)     { printf("create\n"); }
+void display(void)    { printf("display\n"); }
+void search(void)     { printf("search\n"); }
+void issueBook(void)  { printf("issue\n"); }
+void returnBook(void) { printf("return\n"); }
+int main(){
+
+    
+}
